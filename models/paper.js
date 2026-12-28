@@ -38,4 +38,9 @@ const paperSchema = new mongoose.Schema({
   }
 });
 
+paperSchema.index({ year: 1, branch: 1, subject: 1, examtype: 1 });
+
+paperSchema.index({ year: 1, branch: 1 });
+
+
 module.exports = mongoose.model("NewPaper", paperSchema);
